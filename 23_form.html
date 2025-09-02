@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Form Example</title>
+</head>
+<body>
+
+<h2>User Registration Form</h2>
+
+<form onsubmit="showMessage(event)">
+  <!-- Name -->
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name"><br><br>
+
+  <!-- Radio buttons -->
+  <label>Gender:</label>
+  <input type="radio" name="gender" value="male"> Male
+  <input type="radio" name="gender" value="female"> Female<br><br>
+
+  <!-- Dropdown -->
+  <label for="country">Country:</label>
+  <select id="country" name="country">
+    <option value="india">India</option>
+    <option value="usa">USA</option>
+    <option value="uk">UK</option>
+  </select><br><br>
+
+  <!-- Submit -->
+  <input type="submit" value="Register">
+</form>
+
+<!-- Success message -->
+<p id="result" style="color:green; font-weight:bold;"></p>
+
+<script>
+function showMessage(event) {
+  event.preventDefault(); // stop page refresh
+  document.getElementById("result").innerText = "Submitted Successfully!";
+}
+</script>
+
+</body>
+</html>
